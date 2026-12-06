@@ -197,3 +197,12 @@ Only used global memory because that is the default with Cuda Mallow, I knew the
 
 ## How the AI was used
 It was used in fixing grammar mistakes in this documentation, it was also utilized for tracking some variable name mistakes (sometimes I forgot I named map_size_z into map_size_y, because GPU thread assignment uses x and y as base default assignement and can't use z unless its 3D. Other errors were fixed by compiling and tracking.)
+
+## Sources
+Fade formula = https://ionloft.com/design-principles-illustrated/effects/perlin-noise/
+
+Simpler generation formula = https://www.geeksforgeeks.org/dsa/linear-congruence-method-for-generating-pseudo-random-numbers/
+
+Thread assignment = https://www.geeksforgeeks.org/cpp/thread-hierarchy-in-cuda-1/
+
+Cuda Events (timing = https://docs.nvidia.com/cuda/cuda-runtime-api/cuda_runtime_api/group__CUDART__EVENT.html)
