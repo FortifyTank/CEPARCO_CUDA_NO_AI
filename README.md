@@ -195,5 +195,5 @@ Each of the threads have a check before computing if the target column is within
 ### 5. Which GPU memory types did I use?
 Only used global memory because that is the default with Cuda Mallow, I knew the logic behind shared and cosntant memory but did not know how to code it at the time. Also my Free T4 GPU usage ran out so I can't test anymore.
 
-## How the AI wased
+## How the AI was used
 It was used in fixing grammar mistakes in this documentation, it was also utilized for tracking some variable name mistakes (sometimes I forgot I named map_size_z into map_size_y, because GPU thread assignment uses x and y as base default assignement and can't use z unless its 3D. Other errors were fixed by compiling and tracking.)
