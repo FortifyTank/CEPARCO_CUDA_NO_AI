@@ -1,6 +1,6 @@
 # CPU vs GPU: Terrain Generation Comparison (REBUILT)
 
-**Google Colab Link:** https://colab.research.google.com/drive/1Q-NDsctdLlZCkghURZnLbDGAohOrTfih?authuser=1#scrollTo=3sKgihAVVLyy
+**Google Colab Link:** https://colab.research.google.com/drive/1Q-NDsctdLlZCkghURZnLbDGAohOrTfih?usp=sharing
 
 ## Abstract
 This project is a rebuild of our group's first CEPARCO project because the original code was AI-generated so I decided to write every line of code myself since I knew the formula for the terrain and wanted to explore what CUDA is. The program will only be using Mountain specifications and uses a pseudo-random seed like minecraft. I will compare sequential C and CUDA, which assigns threads, so see if they would produce identical results or time. This version is less optimized since I used a lot of variables and arrays but I can assure that AI was not used in any code generation.
